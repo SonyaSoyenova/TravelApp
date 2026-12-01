@@ -71,7 +71,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ## Готовый APK
 
-В архиве исправленной версии готовый APK находится в `TravelApp/apk/TravelApp-debug.apk`. В комплект также входят исходный код, руководство пользователя и инструкция по сборке. [Скачать TravelApp-4.zip]()
+В архиве исправленной версии готовый APK находится в `TravelApp/apk/TravelApp-debug.apk`. В комплект также входят исходный код, руководство пользователя и инструкция по сборке. [Скачать TravelApp-4.zip](https://github.com/SonyaSoyenova/TravelApp/raw/refs/heads/main/apk/TravelApp-debug.apk)
 
 ## Экраны
 
